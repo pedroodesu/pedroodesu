@@ -2,9 +2,9 @@
 
 **IT student focused on back-end and full stack development, looking for an IT internship.**
 
-I study Systems Analysis and Development at UNINTER (2026–2028) and turn what I learn into practical experience through projects and continuous learning. I am also interested in databases, ERP, cloud, DevOps, information security and IT governance.
+I study Systems Analysis and Development at UNINTER (2026–2028), and I learn best by building. My projects are where I put what I study into practice: from business rules inside the database to AI agents that ask before changing anything.
 
-I am communicative, organized and curious. I learn quickly, work well in a team and enjoy understanding problems, building solutions and exploring new technologies.
+I enjoy understanding how a problem really works before solving it. I'm also curious about databases, ERP, cloud, DevOps, information security and IT governance, and I'm looking for a team where I can contribute and keep learning.
 
 ## Tech stack
 
@@ -26,7 +26,7 @@ I am communicative, organized and curious. I learn quickly, work well in a team 
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="48" height="48">
 </p>
 
-Also: SQL, PL/SQL, React, Node.js, REST APIs, Git, GitHub Actions, Docker, Linux
+Also: SQL, PL/SQL, React, Node.js, REST APIs, Spring AI, Model Context Protocol (MCP), Git, GitHub Actions, Docker, Linux
 
 ## Featured projects
 
@@ -37,19 +37,19 @@ Order-to-Cash ERP built with Java 21, Spring Boot and Oracle (SQL and PL/SQL).
 - Credit check, inventory reservation, shipping, invoicing and payments
 - Double-entry ledger, financial reports, user roles and audit trail
 
+### [OrderFlow Copilot](https://github.com/pedroodesu/orderflow-copilot)
+
+AI agents that work on top of OrderFlow ERP, built with Java, Spring AI and the Model Context Protocol (MCP).
+
+- An orchestrator delegates to sales, warehouse, finance and audit agents, each with its own ERP user
+- Every change needs human approval; CI tests the agents against a scripted fake model
+
 ### [OpsCompass](https://github.com/pedroodesu/opscompass) · In development
 
 IT Service Management platform based on ITIL 4, built with C#, ASP.NET Core and PostgreSQL.
 
-- Secure login and an audit trail that cannot be edited
-- Incident creation with priority and status rules enforced by the database
-
-### [OrderFlow Copilot](https://github.com/pedroodesu/orderflow-copilot) · Work in progress
-
-AI agents that will work together on top of OrderFlow ERP.
-
-- Stack: Java and the Model Context Protocol (MCP)
-- Early stage: no features released yet
+- Secure login and an audit trail protected by database triggers
+- Incident assignment and status flow, with priority and SLA clocks handled by the database
 
 ## Coursework and practice
 
